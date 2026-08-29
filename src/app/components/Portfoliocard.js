@@ -1,21 +1,13 @@
 "use client"
 
-import Image from "next/image";
 import { FaArrowUpRightFromSquare, FaGithub } from "react-icons/fa6";
+import ProjectPreviewCarousel from "./ProjectPreviewCarousel";
 
-function PortfolioCard({ title, tagline, bullets, stack, previewImage, altName, demoLink, githubLink, className = "" }) {
+function PortfolioCard({ title, tagline, bullets, stack, images, demoLink, githubLink, className = "" }) {
   return (
     <article className={`h-[500px] w-full overflow-hidden rounded-2xl border border-red-100 bg-white shadow-[0_18px_50px_-30px_rgba(127,29,29,0.45)] ${className}`}>
       <div className="flex h-full flex-col p-5 sm:p-6">
-        <div className="overflow-hidden rounded-xl bg-neutral-100">
-          <Image
-            className="h-48 w-full object-cover"
-            src={previewImage}
-            alt={altName}
-            width={1200}
-            height={675}
-          />
-        </div>
+        <ProjectPreviewCarousel images={images} />
 
         <div className="mt-4 flex flex-1 flex-col">
           <div>
