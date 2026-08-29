@@ -31,7 +31,7 @@ function ProjectPreviewCarousel({ images, interval = 6000 }) {
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
     >
-      <div className="relative h-48 w-full">
+      <div className="relative h-60 w-full">
         {images.map((image, index) => (
           <Image
             key={`${image.src}-${index}`}
