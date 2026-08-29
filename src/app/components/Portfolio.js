@@ -19,6 +19,20 @@ const portfolioItems = [
     altName: "AgendaPro project preview",
   },
   {
+    title: "Gestion Academique",
+    tagline: "Full academic management system with role-based access.",
+    bullets: [
+      "Designed a complete academic management system",
+      "Built a decoupled frontend + RESTful backend architecture",
+      "Core academic workflows with role-based access",
+    ],
+    stack: ["Next.js", "Spring Boot", "PostgreSQL", "REST API"],
+    previewImage: "/agenda/pro2.png",
+    demoLink: "/",
+    githubLink: "/",
+    altName: "Gestion Academique project preview",
+  },
+  {
     title: "AI Flashcards",
     tagline: "Study support with AI-generated flashcards.",
     bullets: [
