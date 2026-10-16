@@ -37,8 +37,8 @@ const portfolioItems = [
       { src: "/GestionAc/GestionAc3.png", alt: "Gestion Academique chat preview" },
       { src: "/GestionAc/GestionAc4.png", alt: "Gestion Academique results preview" },
     ],
-    demoLink: "/",
-    githubLink: "/",
+    demoLink: "https://gestion-academique.vercel.app/",
+    githubLink: "https://github.com/seifeddinne0/PFE-front-end",
   },
   {
     title: "AI Flashcards",
