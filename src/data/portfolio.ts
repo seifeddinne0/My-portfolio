@@ -51,7 +51,7 @@ export const content = {
       { name: "Node.js", ring: "outer", delay: "-13s" },
       { name: "PostgreSQL", ring: "outer", delay: "-26s" },
       { name: "React", ring: "inner", delay: "0s" },
-      { name: "TypeScript", ring: "inner", delay: "-10s" },
+      { name: "Spring Boot", ring: "inner", delay: "-16s" },
       { name: "Tailwind CSS", ring: "inner", delay: "-20s" },
     ],
   },
@@ -85,11 +85,17 @@ export const content = {
   projectTabsLabel: "Projects",
   projectPanelId: "project-panel",
   projectFallback: "your screenshot here",
+  projectCategoryLabel: "Project categories",
+  projectCategories: {
+    fullStack: "Full Stack Projects",
+    freelance: "Freelance Projects",
+  },
+  freelanceProjectsEmpty: "Freelance projects will appear here soon.",
   projectActions: {
     live: "Live Demo",
     github: "GitHub",
   },
-  projects: [
+  fullStackProjects: [
     {
       slug: "agendapro",
       name: "AgendaPro",
@@ -102,12 +108,12 @@ export const content = {
       ],
       tags: ["Next.js", "React", "Tailwind", "JavaScript"],
       gradient: "linear-gradient(140deg,#1d1450,#3a1c70)",
-      screenshot: "/agenda/pro5.png",
+      screenshot: "/agenda/Agenda.png",
       screenshotAlt: "AgendaPro dashboard preview",
       // TODO: Replace with the live project URL.
-      live: "#",
+      live: "https://agenda-pro-beige.vercel.app/",
       // TODO: Replace with the project repository URL.
-      github: "#",
+      github: "https://github.com/seifeddinne0/AgendaPro",
     },
     {
       slug: "gestion-academique",
@@ -124,9 +130,9 @@ export const content = {
       screenshot: "/GestionAc/GestionAc2.png",
       screenshotAlt: "Gestion Academique dashboard preview",
       // TODO: Replace with the live project URL.
-      live: "#",
+      live: "https://gestion-academique.vercel.app/",
       // TODO: Replace with the project repository URL.
-      github: "#",
+      github: "https://github.com/seifeddinne0/PFE-backend",
     },
     {
       slug: "ai-flashcards",
@@ -140,12 +146,12 @@ export const content = {
       ],
       tags: ["Next.js", "React", "JavaScript", "AI"],
       gradient: "linear-gradient(140deg,#14141c,#2a2060)",
-      screenshot: "/flashcards/flashcard4.png",
+      screenshot: "/flashcards/flashcards.png",
       screenshotAlt: "AI Flashcards study preview",
       // TODO: Replace with the live project URL.
-      live: "#",
+      live: "https://flashcards-web-app-two.vercel.app/",
       // TODO: Replace with the project repository URL.
-      github: "#",
+      github: "https://github.com/seifeddinne0/Flashcards-web-app",
     },
     {
       slug: "qr-generator",
@@ -159,12 +165,86 @@ export const content = {
       ],
       tags: ["Next.js", "React", "Tailwind", "JavaScript"],
       gradient: "linear-gradient(140deg,#6d5cf0,#a99bff)",
-      screenshot: "/qrcode/qr1.png",
+      screenshot: "/qrcode/qr.png",
       screenshotAlt: "QR Generator form preview",
       // TODO: Replace with the live project URL.
-      live: "#",
+      live: "https://qr-generator-six-gamma.vercel.app/",
       // TODO: Replace with the project repository URL.
-      github: "#",
+      github: "https://github.com/seifeddinne0/QR-generator",
+    },
+  ] satisfies Project[],
+  freelanceProjects: [
+    {
+      slug: "brooks-coffee-menu",
+      name: "Brooks Menu",
+      subtitle: "Digital menu for a coffee shop",
+      tagline:
+        "A mobile-first digital menu for a coffee shop.",
+      bullets: [
+        "Clean category navigation for coffee, cold drinks, and pastries",
+        "Fast and responsive for scanning from a QR code at the table",
+        "Warm, branded design matching the cafe's identity",
+      ],
+      tags: ["React", "Tailwind CSS", "Responsive Design", "QR Menu"],
+      gradient: "linear-gradient(140deg,#38251d,#9d6947)",
+      screenshot: "/projects/brooks-menu.png",
+      screenshotAlt: "Brooks Coffee digital menu preview",
+      live: "https://brooks-nabeul.netlify.app/",
+      github: "",
+    },
+    {
+      slug: "the-garden-menu",
+      name: "The Garden Menu",
+      subtitle: "Online menu for a coffee shop",
+      tagline:
+        " A fresh, easy-to-browse online menu for a café.",
+      bullets: [
+        "Visual layout with a green, garden-style identity",
+        "Organized sections with prices and item descriptions",
+        "Smooth mobile experience for in-cafe browsing",
+      ],
+      tags: ["React", "Tailwind CSS", "UI Design", "Responsive"],
+      gradient: "linear-gradient(140deg,#193d2d,#7ba77c)",
+      screenshot: "/projects/the-garden-menu.png",
+      screenshotAlt: "The Garden online menu preview",
+      live: "https://the-garden-coffee.netlify.app/",
+      github: "",
+    },
+    {
+      slug: "elvi",
+      name: "ELVI",
+      subtitle: "Espace Des Langues Vivantes, Nabeul",
+      tagline:
+        "A landing page that turns visitors into language students.",
+      bullets: [
+        "Conversion-focused structure with courses, benefits, and contact CTA",
+        "Clear presentation of the languages and programs offered",
+        "Modern, trustworthy design aimed at students and parents",
+      ],
+      tags: ["Next.js", "Tailwind CSS", "Landing Page", "SEO", "Responsive"],
+      gradient: "linear-gradient(140deg,#122946,#335d85)",
+      screenshot: "/projects/elvi-landing.png",
+      screenshotAlt: "ELVI language school landing page preview",
+      live: "https://elvi-landing.netlify.app/",
+      github: "",
+    },
+    {
+      slug: "sushi-co-menu",
+      name: "Sushi&Co Menu",
+      subtitle: "Online menu for a sushi restaurant",
+      tagline:
+        "A sleek, modern online menu for a sushi restaurant.",
+      bullets: [
+        "Menu grouped by type, including maki, nigiri, sets, and drinks",
+        "Bold, food-first visuals with a dark, modern style",
+        "Easy to extend later with online ordering",
+      ],
+      tags: ["React", "Tailwind CSS", "UI/UX", "Responsive"],
+      gradient: "linear-gradient(140deg,#171717,#8e292b)",
+      screenshot: "/projects/sushi-co-menu.png",
+      screenshotAlt: "Sushi&Co online menu preview",
+      live: "https://sushi-co-nabeul.netlify.app/",
+      github: "",
     },
   ] satisfies Project[],
   contact: {
