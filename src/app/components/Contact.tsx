@@ -37,7 +37,13 @@ export default function Contact() {
           <h2>{content.contact.title}</h2>
           <div className="clist">
             {content.contact.links.map((link) => (
-              <a className="cl" href={link.href} key={link.type}>
+              <a
+                className="cl"
+                href={link.href}
+                key={link.type}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <ContactIcon type={link.type} />
                 {link.label}
               </a>

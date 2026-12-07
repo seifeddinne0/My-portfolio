@@ -155,12 +155,23 @@ export default function ProjectShowcase() {
                 {(project.live || project.github) && (
                   <div className="acts">
                     {project.live && (
-                      <Button href={project.live} variant="primary" small>
+                      <Button
+                        href={project.live}
+                        variant="primary"
+                        small
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
                         {content.projectActions.live}
                       </Button>
                     )}
                     {project.github && (
-                      <Button href={project.github} small>
+                      <Button
+                        href={project.github}
+                        small
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
                         {content.projectActions.github}
                       </Button>
                     )}
