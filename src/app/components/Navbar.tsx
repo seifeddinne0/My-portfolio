@@ -24,39 +24,49 @@ export default function Navbar() {
   }, []);
 
   return (
-    <nav className={isOpen ? "open" : ""}>
-      <div className="wrap">
-        <a className="brand" href="#" aria-label={content.brand}>
-          {content.brand}
-        </a>
-        <ul id="site-navigation">
-          {content.nav.map((link) => (
-            <li key={link.href}>
-              <a href={link.href} onClick={() => setIsOpen(false)}>
-                {link.label}
+    <>
+      <nav className={isOpen ? "open" : ""}>
+        <div className="wrap">
+          <a className="brand" href="#" aria-label={content.brand}>
+            {content.brand}
+          </a>
+          <ul id="site-navigation">
+            {content.nav.map((link) => (
+              <li key={link.href}>
+                <a href={link.href} onClick={() => setIsOpen(false)}>
+                  {link.label}
+                </a>
+              </li>
+            ))}
+            <li className="cv">
+              <a href={content.cv} download>
+                {content.downloadCv}
               </a>
             </li>
-          ))}
-          <li className="cv">
-            <a href={content.cv} download>
-              {content.downloadCv}
-            </a>
-          </li>
-        </ul>
-        <Button href={content.cv} variant="primary" small download>
-          {content.downloadCv}
-        </Button>
+          </ul>
+          <Button href={content.cv} variant="primary" small download>
+            {content.downloadCv}
+          </Button>
+          <button
+            className="menu"
+            type="button"
+            aria-label={isOpen ? content.menu.close : content.menu.open}
+            aria-expanded={isOpen}
+            aria-controls="site-navigation"
+            onClick={() => setIsOpen((open) => !open)}
+          >
+            <span />
+          </button>
+        </div>
+      </nav>
+      {isOpen && (
         <button
-          className="menu"
+          className="nav-backdrop"
           type="button"
-          aria-label={isOpen ? content.menu.close : content.menu.open}
-          aria-expanded={isOpen}
-          aria-controls="site-navigation"
-          onClick={() => setIsOpen((open) => !open)}
-        >
-          <span />
-        </button>
-      </div>
-    </nav>
+          aria-label={content.menu.close}
+          onClick={() => setIsOpen(false)}
+        />
+      )}
+    </>
   );
 }

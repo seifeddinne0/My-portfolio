@@ -2,6 +2,7 @@
 
 import type { PointerEvent } from "react";
 import type { Skill } from "../../data/portfolio";
+import { skillIcons } from "./skillIcons";
 
 export default function SkillTile({ skill }: { skill: Skill }) {
   const handlePointerMove = (event: PointerEvent<HTMLDivElement>) => {
@@ -9,14 +10,16 @@ export default function SkillTile({ skill }: { skill: Skill }) {
     event.currentTarget.style.setProperty("--mx", `${event.clientX - bounds.left}px`);
     event.currentTarget.style.setProperty("--my", `${event.clientY - bounds.top}px`);
   };
+  const { Icon, color } = skillIcons[skill.name];
 
   return (
-    <div className="tile" onPointerMove={handlePointerMove}>
-      <i>{skill.abbreviation}</i>
-      <div>
-        <b>{skill.name}</b>
-        <span>{skill.category}</span>
-      </div>
+    <div
+      className="tile"
+      role="img"
+      aria-label={`${skill.name}, ${skill.category}`}
+      onPointerMove={handlePointerMove}
+    >
+      <Icon aria-hidden="true" style={{ color }} />
     </div>
   );
 }

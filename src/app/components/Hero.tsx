@@ -10,6 +10,7 @@ export default function Hero() {
           <i />
           {content.hero.badge}
         </div>
+        <Orbit />
         <h1>
           {content.hero.intro}
           <span>{content.hero.name}</span>
@@ -22,7 +23,6 @@ export default function Hero() {
           <Button href="#portfolio">{content.hero.viewPortfolio}</Button>
         </div>
       </div>
-      <Orbit />
     </header>
   );
 }

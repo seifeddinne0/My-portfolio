@@ -1,5 +1,4 @@
 export type Skill = {
-  abbreviation: string;
   name: string;
   category: string;
 };
@@ -9,6 +8,7 @@ export type Project = {
   name: string;
   subtitle: string;
   tagline: string;
+  featured?: boolean;
   bullets: string[];
   tags: string[];
   gradient: string;
@@ -61,36 +61,33 @@ export const content = {
     portfolio: "My Portfolio",
   },
   about: {
+    eyebrow: "Behind the code",
+    headline: "I turn ideas into dependable web products.",
     description:
-      "Computer Science graduate specialized in modern web development, with solid hands-on experience in Next.js, React, TypeScript, and full-stack development. Skilled at designing performant, responsive, and maintainable applications, with close attention to architecture, security, and best practices. Curious, self-driven, and detail-oriented when solving technical problems.",
+      "I’m Seif, a Computer Science graduate focused on full-stack development. I build responsive apps with Next.js, React, and TypeScript, and enjoy polishing the details that make a product feel clear, fast, and easy to use.",
     facts: [
-      { label: "Education", value: "Computer Science graduate" },
-      { label: "Specialty", value: "Modern web development" },
-      { label: "Attention to", value: "Architecture, security, best practices" },
+      { icon: "education", label: "Education", value: "Computer Science graduate" },
+      { icon: "focus", label: "Focus", value: "Frontend and full-stack development" },
+      { icon: "values", label: "I care about", value: "Responsive, maintainable products" },
     ],
   },
   skills: [
-    { abbreviation: "N", name: "Next.js", category: "Frontend" },
-    { abbreviation: "Re", name: "React", category: "Frontend" },
-    { abbreviation: "TS", name: "TypeScript", category: "Frontend" },
-    { abbreviation: "Tw", name: "Tailwind CSS", category: "Frontend" },
-    { abbreviation: "JS", name: "JavaScript", category: "Frontend" },
-    { abbreviation: "No", name: "Node.js", category: "Backend" },
-    { abbreviation: "Ex", name: "Express", category: "Backend" },
-    { abbreviation: "Sb", name: "Spring Boot", category: "Backend" },
-    { abbreviation: "Pg", name: "PostgreSQL", category: "Database" },
-    { abbreviation: "Gt", name: "Git", category: "Tools" },
+    { name: "Next.js", category: "Frontend" },
+    { name: "React", category: "Frontend" },
+    { name: "TypeScript", category: "Frontend" },
+    { name: "Tailwind CSS", category: "Frontend" },
+    { name: "JavaScript", category: "Frontend" },
+    { name: "Node.js", category: "Backend" },
+    { name: "Express", category: "Backend" },
+    { name: "Spring Boot", category: "Backend" },
+    { name: "PostgreSQL", category: "Database" },
+    { name: "Git", category: "Tools" },
   ] satisfies Skill[],
   projectsHeading: "Projects",
-  projectTabsLabel: "Projects",
-  projectPanelId: "project-panel",
-  projectFallback: "your screenshot here",
-  projectCategoryLabel: "Project categories",
-  projectCategories: {
-    fullStack: "Full Stack Projects",
-    freelance: "Freelance Projects",
+  projectFilters: {
+    featured: "Featured",
+    all: "All projects",
   },
-  freelanceProjectsEmpty: "Freelance projects will appear here soon.",
   projectActions: {
     live: "Live Demo",
     github: "GitHub",
@@ -101,6 +98,7 @@ export const content = {
       name: "AgendaPro",
       subtitle: "Event planning",
       tagline: "Event planning and scheduling for busy teams.",
+      featured: true,
       bullets: [
         "Built a complete event-management web application from the ground up",
         "Secure authentication with NextAuth",
@@ -120,6 +118,7 @@ export const content = {
       name: "Gestion Academique",
       subtitle: "Role-based system",
       tagline: "Full academic management system with role-based access.",
+      featured: true,
       bullets: [
         "Designed a complete academic management system",
         "Built a decoupled frontend + RESTful backend architecture",
@@ -139,6 +138,7 @@ export const content = {
       name: "AI Flashcards",
       subtitle: "AI-generated study cards",
       tagline: "Study support with AI-generated flashcards.",
+      featured: true,
       bullets: [
         "Developed a SaaS-style educational flashcard application",
         "Integrated artificial intelligence for automatic generation",
